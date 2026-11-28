@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-11-28T17:08:13.495Z",
-  "totalBroadcasts": 43,
+  "lastRun": "2026-11-28T23:54:49.885Z",
+  "totalBroadcasts": 44,
   "history": [
     {
       "id": "post-d001-morning",
@@ -386,6 +386,15 @@
       "postedAt": "2026-11-28T17:08:13.495Z",
       "mainTweetId": "2126724827784364522",
       "replyTweetId": "2126724839415107962",
+      "simulated": false,
+      "retweetedBy3K": true
+    },
+    {
+      "id": "post-d022-afternoon",
+      "category": "token-optimization",
+      "postedAt": "2026-11-28T23:54:49.885Z",
+      "mainTweetId": "2126827153375601037",
+      "replyTweetId": "2126827165002125586",
       "simulated": false,
       "retweetedBy3K": true
     }
