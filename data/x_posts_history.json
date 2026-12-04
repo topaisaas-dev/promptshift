@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-03T16:49:00.687Z",
-  "totalBroadcasts": 50,
+  "lastRun": "2026-12-04T09:47:37.856Z",
+  "totalBroadcasts": 51,
   "history": [
     {
       "id": "post-d001-morning",
@@ -449,6 +449,15 @@
       "postedAt": "2026-12-03T16:49:00.687Z",
       "mainTweetId": "2128531931901911396",
       "replyTweetId": "2128531943654367378",
+      "simulated": false,
+      "retweetedBy3K": true
+    },
+    {
+      "id": "post-d026-morning",
+      "category": "ast-parity",
+      "postedAt": "2026-12-04T09:47:37.856Z",
+      "mainTweetId": "2128788275863212342",
+      "replyTweetId": "2128788287510753460",
       "simulated": false,
       "retweetedBy3K": true
     }
