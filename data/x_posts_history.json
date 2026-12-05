@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-05T03:46:45.114Z",
-  "totalBroadcasts": 53,
+  "lastRun": "2026-12-05T17:26:40.232Z",
+  "totalBroadcasts": 54,
   "history": [
     {
       "id": "post-d001-morning",
@@ -476,6 +476,15 @@
       "postedAt": "2026-12-05T03:46:45.114Z",
       "mainTweetId": "2129059845575782648",
       "replyTweetId": "2129059857198178449",
+      "simulated": false,
+      "retweetedBy3K": true
+    },
+    {
+      "id": "post-d027-afternoon",
+      "category": "security",
+      "postedAt": "2026-12-05T17:26:40.232Z",
+      "mainTweetId": "2129266184642265277",
+      "replyTweetId": "2129266196252066014",
       "simulated": false,
       "retweetedBy3K": true
     }
