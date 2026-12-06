@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-06T00:28:59.753Z",
-  "totalBroadcasts": 55,
+  "lastRun": "2026-12-06T17:25:47.738Z",
+  "totalBroadcasts": 56,
   "history": [
     {
       "id": "post-d001-morning",
@@ -494,6 +494,15 @@
       "postedAt": "2026-12-06T00:28:59.753Z",
       "mainTweetId": "2129372466623500702",
       "replyTweetId": "2129372478304575832",
+      "simulated": false,
+      "retweetedBy3K": true
+    },
+    {
+      "id": "post-d028-afternoon",
+      "category": "ci-cd",
+      "postedAt": "2026-12-06T17:25:47.738Z",
+      "mainTweetId": "2129628352084353122",
+      "replyTweetId": "2129628363723604342",
       "simulated": false,
       "retweetedBy3K": true
     }
