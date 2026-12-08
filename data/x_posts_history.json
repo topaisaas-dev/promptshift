@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-07T22:05:12.464Z",
-  "totalBroadcasts": 58,
+  "lastRun": "2026-12-08T07:50:48.729Z",
+  "totalBroadcasts": 59,
   "history": [
     {
       "id": "post-d001-morning",
@@ -521,6 +521,15 @@
       "postedAt": "2026-12-07T22:05:12.464Z",
       "mainTweetId": "2130061056785760411",
       "replyTweetId": "2130061068257136692",
+      "simulated": false,
+      "retweetedBy3K": true
+    },
+    {
+      "id": "post-d030-morning",
+      "category": "terminal",
+      "postedAt": "2026-12-08T07:50:48.729Z",
+      "mainTweetId": "2130208427980812528",
+      "replyTweetId": "2130208439850701010",
       "simulated": false,
       "retweetedBy3K": true
     }
