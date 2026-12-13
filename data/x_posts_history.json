@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-12T01:50:37.040Z",
-  "totalBroadcasts": 64,
+  "lastRun": "2026-12-13T00:28:00.790Z",
+  "totalBroadcasts": 65,
   "history": [
     {
       "id": "post-d001-morning",
@@ -575,6 +575,15 @@
       "postedAt": "2026-12-12T01:50:37.040Z",
       "mainTweetId": "2131567334838214926",
       "replyTweetId": "2131567346317918717",
+      "simulated": false,
+      "retweetedBy3K": true
+    },
+    {
+      "id": "post-d033-morning",
+      "category": "multi-agent",
+      "postedAt": "2026-12-13T00:28:00.790Z",
+      "mainTweetId": "2131908934747537631",
+      "replyTweetId": "2131908946202116574",
       "simulated": false,
       "retweetedBy3K": true
     }
