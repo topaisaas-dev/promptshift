@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-17T22:24:44.461Z",
-  "totalBroadcasts": 72,
+  "lastRun": "2026-12-18T01:40:46.903Z",
+  "totalBroadcasts": 73,
   "history": [
     {
       "id": "post-d001-morning",
@@ -647,6 +647,15 @@
       "postedAt": "2026-12-17T22:24:44.461Z",
       "mainTweetId": "2133689850452742197",
       "replyTweetId": "2133689862368711089",
+      "simulated": false,
+      "retweetedBy3K": true
+    },
+    {
+      "id": "post-d037-morning",
+      "category": "syntax-traps",
+      "postedAt": "2026-12-18T01:40:46.903Z",
+      "mainTweetId": "2133739186364559413",
+      "replyTweetId": "2133739197953446160",
       "simulated": false,
       "retweetedBy3K": true
     }
