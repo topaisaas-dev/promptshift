@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-26T15:10:28.099Z",
-  "totalBroadcasts": 93,
+  "lastRun": "2026-12-26T22:18:54.322Z",
+  "totalBroadcasts": 94,
   "history": [
     {
       "id": "post-d001-morning",
@@ -835,6 +835,14 @@
       "postedAt": "2026-12-26T15:10:28.099Z",
       "mainTweetId": "mock_main_1798297828099",
       "replyTweetId": "mock_reply_1798297828099",
+      "simulated": true
+    },
+    {
+      "id": "post-d047-afternoon",
+      "category": "mcp-ecosystem",
+      "postedAt": "2026-12-26T22:18:54.322Z",
+      "mainTweetId": "mock_main_1798323534322",
+      "replyTweetId": "mock_reply_1798323534322",
       "simulated": true
     }
   ]
