@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-29T04:22:25.123Z",
-  "totalBroadcasts": 99,
+  "lastRun": "2026-12-29T16:43:40.173Z",
+  "totalBroadcasts": 100,
   "history": [
     {
       "id": "post-d001-morning",
@@ -883,6 +883,14 @@
       "postedAt": "2026-12-29T04:22:25.123Z",
       "mainTweetId": "mock_main_1798518145123",
       "replyTweetId": "mock_reply_1798518145123",
+      "simulated": true
+    },
+    {
+      "id": "post-d050-afternoon",
+      "category": "multi-agent",
+      "postedAt": "2026-12-29T16:43:40.173Z",
+      "mainTweetId": "mock_main_1798562620173",
+      "replyTweetId": "mock_reply_1798562620173",
       "simulated": true
     }
   ]
