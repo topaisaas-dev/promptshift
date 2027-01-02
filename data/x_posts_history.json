@@ -1,6 +1,6 @@
 {
-  "lastRun": "2027-01-01T16:53:05.074Z",
-  "totalBroadcasts": 106,
+  "lastRun": "2027-01-02T00:00:11.557Z",
+  "totalBroadcasts": 107,
   "history": [
     {
       "id": "post-d001-morning",
@@ -939,6 +939,14 @@
       "postedAt": "2027-01-01T16:53:05.074Z",
       "mainTweetId": "mock_main_1798822385074",
       "replyTweetId": "mock_reply_1798822385074",
+      "simulated": true
+    },
+    {
+      "id": "post-d054-morning",
+      "category": "security",
+      "postedAt": "2027-01-02T00:00:11.557Z",
+      "mainTweetId": "mock_main_1798848011557",
+      "replyTweetId": "mock_reply_1798848011557",
       "simulated": true
     }
   ]
